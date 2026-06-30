@@ -1,0 +1,2123 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Brief Konten — Sharia Awards 2026</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --gold: #C9A84C;
+    --gold-light: #E8D48B;
+    --gold-dark: #8B6914;
+    --navy: #0D1B2A;
+    --navy-mid: #1A2F45;
+    --navy-light: #263D56;
+    --cream: #FAF7F2;
+    --cream-dark: #F0EBE0;
+    --text: #1A1A2E;
+    --text-muted: #4A5568;
+    --text-light: #718096;
+    --white: #FFFFFF;
+    --success: #2D7A4F;
+    --success-bg: #E8F5EE;
+    --warning: #B7791F;
+    --warning-bg: #FFFBEB;
+    --danger: #C53030;
+    --danger-bg: #FFF5F5;
+    --info: #2B6CB0;
+    --info-bg: #EBF4FF;
+    --border: rgba(201,168,76,0.25);
+    --border-soft: rgba(0,0,0,0.08);
+    --shadow-sm: 0 1px 3px rgba(0,0,0,0.08);
+    --shadow-md: 0 4px 16px rgba(0,0,0,0.1);
+    --shadow-lg: 0 8px 32px rgba(0,0,0,0.12);
+    --radius: 12px;
+    --radius-sm: 8px;
+    --radius-lg: 16px;
+    --radius-xl: 24px;
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+
+  body {
+    font-family: 'DM Sans', sans-serif;
+    background: var(--cream);
+    color: var(--text);
+    min-height: 100vh;
+    font-size: 15px;
+    line-height: 1.6;
+  }
+
+  /* ====== HEADER ====== */
+  .site-header {
+    background: var(--navy);
+    padding: 0 2rem;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    border-bottom: 1px solid rgba(201,168,76,0.3);
+  }
+
+  .header-inner {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 64px;
+    gap: 1rem;
+  }
+
+  .logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    text-decoration: none;
+  }
+
+  .logo-emblem {
+    width: 38px;
+    height: 38px;
+    background: linear-gradient(135deg, var(--gold) 0%, var(--gold-dark) 100%);
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: 'Playfair Display', serif;
+    font-size: 16px;
+    font-weight: 600;
+    color: var(--navy);
+    flex-shrink: 0;
+  }
+
+  .logo-text { color: var(--white); }
+  .logo-text .brand { font-family: 'Playfair Display', serif; font-size: 15px; font-weight: 500; line-height: 1.2; }
+  .logo-text .tagline { font-size: 11px; color: var(--gold-light); letter-spacing: 0.5px; }
+
+  .header-nav { display: flex; gap: 4px; }
+
+  .nav-btn {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    padding: 7px 14px;
+    border: 1px solid transparent;
+    border-radius: var(--radius-sm);
+    background: transparent;
+    color: rgba(255,255,255,0.65);
+    font-size: 13.5px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.2s;
+    font-family: 'DM Sans', sans-serif;
+    white-space: nowrap;
+  }
+
+  .nav-btn:hover { color: var(--white); background: rgba(255,255,255,0.08); }
+  .nav-btn.active { color: var(--gold-light); background: rgba(201,168,76,0.12); border-color: rgba(201,168,76,0.3); }
+
+  .nav-btn svg { width: 15px; height: 15px; flex-shrink: 0; }
+
+  /* ====== MAIN LAYOUT ====== */
+  .main-wrap {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 2rem 1.5rem 4rem;
+  }
+
+  /* ====== VIEWS ====== */
+  .view { display: none; }
+  .view.active { display: block; }
+
+  /* ====== HERO BANNER ====== */
+  .hero {
+    background: var(--navy);
+    border-radius: var(--radius-xl);
+    padding: 3rem 3rem 2.5rem;
+    margin-bottom: 2rem;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .hero::before {
+    content: '';
+    position: absolute;
+    top: -40px; right: -40px;
+    width: 280px; height: 280px;
+    background: radial-gradient(circle, rgba(201,168,76,0.15) 0%, transparent 70%);
+    pointer-events: none;
+  }
+
+  .hero::after {
+    content: 'SA';
+    position: absolute;
+    bottom: -20px; right: 2.5rem;
+    font-family: 'Playfair Display', serif;
+    font-size: 160px;
+    font-weight: 600;
+    color: rgba(201,168,76,0.06);
+    pointer-events: none;
+    line-height: 1;
+  }
+
+  .hero-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    background: rgba(201,168,76,0.15);
+    border: 1px solid rgba(201,168,76,0.35);
+    color: var(--gold-light);
+    font-size: 12px;
+    font-weight: 500;
+    letter-spacing: 0.5px;
+    padding: 5px 12px;
+    border-radius: 999px;
+    margin-bottom: 1.25rem;
+  }
+
+  .hero h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(1.75rem, 4vw, 2.5rem);
+    font-weight: 500;
+    color: var(--white);
+    line-height: 1.25;
+    margin-bottom: 0.75rem;
+  }
+
+  .hero h1 span { color: var(--gold); }
+
+  .hero p {
+    color: rgba(255,255,255,0.6);
+    font-size: 15px;
+    max-width: 520px;
+    margin-bottom: 2rem;
+  }
+
+  .hero-cta {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+  }
+
+  .btn-primary {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: var(--gold);
+    color: var(--navy);
+    font-weight: 600;
+    font-size: 14px;
+    padding: 11px 22px;
+    border-radius: var(--radius-sm);
+    border: none;
+    cursor: pointer;
+    transition: all 0.2s;
+    text-decoration: none;
+    font-family: 'DM Sans', sans-serif;
+  }
+
+  .btn-primary:hover { background: var(--gold-light); transform: translateY(-1px); }
+  .btn-primary:active { transform: translateY(0); }
+
+  .btn-secondary {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: transparent;
+    color: rgba(255,255,255,0.8);
+    font-weight: 500;
+    font-size: 14px;
+    padding: 11px 22px;
+    border-radius: var(--radius-sm);
+    border: 1px solid rgba(255,255,255,0.2);
+    cursor: pointer;
+    transition: all 0.2s;
+    font-family: 'DM Sans', sans-serif;
+  }
+
+  .btn-secondary:hover { background: rgba(255,255,255,0.08); border-color: rgba(255,255,255,0.35); }
+
+  /* ====== STATS ROW ====== */
+  .stats-row {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+    gap: 12px;
+    margin-bottom: 2rem;
+  }
+
+  .stat-card {
+    background: var(--white);
+    border: 1px solid var(--border-soft);
+    border-radius: var(--radius);
+    padding: 1.25rem 1.25rem 1rem;
+    box-shadow: var(--shadow-sm);
+  }
+
+  .stat-label {
+    font-size: 12px;
+    color: var(--text-muted);
+    font-weight: 500;
+    letter-spacing: 0.3px;
+    margin-bottom: 6px;
+  }
+
+  .stat-value {
+    font-family: 'Playfair Display', serif;
+    font-size: 28px;
+    font-weight: 500;
+    color: var(--navy);
+    line-height: 1;
+    margin-bottom: 4px;
+  }
+
+  .stat-sub { font-size: 12px; color: var(--text-light); }
+  .stat-sub.up { color: var(--success); }
+  .stat-sub.warn { color: var(--warning); }
+
+  /* ====== SECTION TITLE ====== */
+  .section-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 1rem;
+    gap: 1rem;
+    flex-wrap: wrap;
+  }
+
+  .section-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.25rem;
+    font-weight: 500;
+    color: var(--navy);
+  }
+
+  /* ====== FORM CARD ====== */
+  .form-card {
+    background: var(--white);
+    border: 1px solid var(--border-soft);
+    border-radius: var(--radius-lg);
+    overflow: hidden;
+    box-shadow: var(--shadow-md);
+  }
+
+  .form-header {
+    background: var(--navy);
+    padding: 1.5rem 2rem;
+    display: flex;
+    align-items: center;
+    gap: 14px;
+  }
+
+  .form-header-icon {
+    width: 42px; height: 42px;
+    background: rgba(201,168,76,0.18);
+    border: 1px solid rgba(201,168,76,0.3);
+    border-radius: 10px;
+    display: flex; align-items: center; justify-content: center;
+    flex-shrink: 0;
+  }
+
+  .form-header-icon svg { width: 20px; height: 20px; color: var(--gold); }
+
+  .form-header-text h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.1rem;
+    font-weight: 500;
+    color: var(--white);
+    margin-bottom: 2px;
+  }
+
+  .form-header-text p { font-size: 13px; color: rgba(255,255,255,0.55); }
+
+  .form-body { padding: 2rem; }
+
+  /* ====== FORM STEPS ====== */
+  .steps-indicator {
+    display: flex;
+    gap: 0;
+    margin-bottom: 2.5rem;
+    background: var(--cream);
+    border-radius: var(--radius-sm);
+    padding: 4px;
+  }
+
+  .step-item {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 7px;
+    padding: 9px 12px;
+    border-radius: 6px;
+    font-size: 13px;
+    font-weight: 500;
+    color: var(--text-light);
+    cursor: pointer;
+    transition: all 0.2s;
+  }
+
+  .step-item.active {
+    background: var(--white);
+    color: var(--navy);
+    box-shadow: var(--shadow-sm);
+  }
+
+  .step-item.done { color: var(--success); }
+
+  .step-num {
+    width: 20px; height: 20px;
+    border-radius: 50%;
+    background: currentColor;
+    opacity: 0.15;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 11px;
+    font-weight: 600;
+    flex-shrink: 0;
+    position: relative;
+  }
+
+  .step-item.active .step-num { opacity: 1; background: var(--navy); color: var(--white); }
+  .step-item.done .step-num { opacity: 1; background: var(--success); color: var(--white); }
+
+  .step-num span { position: absolute; color: var(--white); font-size: 10px; font-weight: 600; }
+
+  .form-page { display: none; }
+  .form-page.active { display: block; }
+
+  /* ====== FORM ELEMENTS ====== */
+  .field-group { display: grid; gap: 1.25rem; margin-bottom: 1.5rem; }
+  .field-group.cols-2 { grid-template-columns: 1fr 1fr; }
+  .field-group.cols-3 { grid-template-columns: 1fr 1fr 1fr; }
+
+  .field { display: flex; flex-direction: column; gap: 6px; }
+
+  .field-label {
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--text);
+    letter-spacing: 0.2px;
+  }
+
+  .field-label .req { color: var(--danger); margin-left: 2px; }
+
+  .field-hint { font-size: 12px; color: var(--text-light); margin-top: -2px; }
+
+  input[type="text"],
+  input[type="date"],
+  input[type="tel"],
+  input[type="email"],
+  input[type="url"],
+  select,
+  textarea {
+    width: 100%;
+    padding: 10px 14px;
+    border: 1.5px solid var(--border-soft);
+    border-radius: var(--radius-sm);
+    font-size: 14px;
+    font-family: 'DM Sans', sans-serif;
+    color: var(--text);
+    background: var(--white);
+    transition: border-color 0.2s, box-shadow 0.2s;
+    outline: none;
+  }
+
+  input:focus, select:focus, textarea:focus {
+    border-color: var(--gold);
+    box-shadow: 0 0 0 3px rgba(201,168,76,0.12);
+  }
+
+  textarea { resize: vertical; min-height: 100px; line-height: 1.6; }
+  select { cursor: pointer; }
+
+  .radio-group, .checkbox-group {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+
+  .radio-pill, .check-pill {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    padding: 8px 14px;
+    border: 1.5px solid var(--border-soft);
+    border-radius: 999px;
+    cursor: pointer;
+    transition: all 0.2s;
+    font-size: 13.5px;
+    font-weight: 500;
+    color: var(--text-muted);
+    user-select: none;
+  }
+
+  .radio-pill:hover, .check-pill:hover { border-color: var(--gold); color: var(--navy); }
+
+  .radio-pill input, .check-pill input { display: none; }
+
+  .radio-pill.selected, .check-pill.selected {
+    border-color: var(--gold);
+    background: rgba(201,168,76,0.08);
+    color: var(--navy);
+  }
+
+  .radio-dot {
+    width: 14px; height: 14px;
+    border-radius: 50%;
+    border: 2px solid currentColor;
+    display: flex; align-items: center; justify-content: center;
+    flex-shrink: 0;
+    opacity: 0.5;
+    transition: all 0.2s;
+  }
+
+  .radio-pill.selected .radio-dot {
+    border-color: var(--gold);
+    background: var(--gold);
+    opacity: 1;
+  }
+
+  .radio-pill.selected .radio-dot::after {
+    content: '';
+    width: 5px; height: 5px;
+    background: var(--white);
+    border-radius: 50%;
+  }
+
+  /* ====== FILE UPLOAD ====== */
+  .upload-zone {
+    border: 2px dashed rgba(201,168,76,0.4);
+    border-radius: var(--radius);
+    padding: 2rem;
+    text-align: center;
+    background: rgba(201,168,76,0.03);
+    cursor: pointer;
+    transition: all 0.2s;
+    position: relative;
+  }
+
+  .upload-zone:hover { border-color: var(--gold); background: rgba(201,168,76,0.06); }
+  .upload-zone.drag-over { border-color: var(--gold); background: rgba(201,168,76,0.1); }
+
+  .upload-zone input[type="file"] {
+    position: absolute; inset: 0;
+    opacity: 0; cursor: pointer;
+    width: 100%; height: 100%;
+    border: none; box-shadow: none;
+    padding: 0;
+  }
+
+  .upload-icon { width: 40px; height: 40px; margin: 0 auto 10px; color: var(--gold); }
+  .upload-title { font-size: 14px; font-weight: 500; color: var(--text); margin-bottom: 4px; }
+  .upload-sub { font-size: 12px; color: var(--text-light); }
+
+  .file-preview {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 12px;
+  }
+
+  .file-chip {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    padding: 6px 10px;
+    background: var(--info-bg);
+    border: 1px solid rgba(43,108,176,0.2);
+    border-radius: 6px;
+    font-size: 12px;
+    font-weight: 500;
+    color: var(--info);
+    max-width: 200px;
+  }
+
+  .file-chip span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+
+  .file-chip-remove {
+    cursor: pointer; flex-shrink: 0;
+    width: 14px; height: 14px;
+    display: flex; align-items: center; justify-content: center;
+    opacity: 0.6; transition: opacity 0.2s;
+  }
+
+  .file-chip-remove:hover { opacity: 1; }
+
+  /* ====== DIVIDER ====== */
+  .form-divider {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    margin: 2rem 0;
+  }
+
+  .form-divider::before, .form-divider::after {
+    content: '';
+    flex: 1;
+    height: 1px;
+    background: var(--border-soft);
+  }
+
+  .form-divider span {
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--text-light);
+    letter-spacing: 1px;
+    text-transform: uppercase;
+  }
+
+  /* ====== COLLAPSIBLE FIELD ====== */
+  .conditional-field { overflow: hidden; transition: all 0.3s; }
+  .conditional-field.hidden { max-height: 0; opacity: 0; pointer-events: none; }
+  .conditional-field.visible { max-height: 200px; opacity: 1; }
+
+  /* ====== FORM NAVIGATION ====== */
+  .form-nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 2.5rem;
+    padding-top: 1.5rem;
+    border-top: 1px solid var(--border-soft);
+  }
+
+  .btn-form-prev {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    background: transparent;
+    border: 1.5px solid var(--border-soft);
+    border-radius: var(--radius-sm);
+    padding: 10px 20px;
+    font-size: 14px;
+    font-weight: 500;
+    color: var(--text-muted);
+    cursor: pointer;
+    transition: all 0.2s;
+    font-family: 'DM Sans', sans-serif;
+  }
+
+  .btn-form-prev:hover { border-color: var(--navy); color: var(--navy); }
+  .btn-form-prev:disabled { opacity: 0.4; pointer-events: none; }
+
+  .btn-form-next {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    background: var(--navy);
+    border: none;
+    border-radius: var(--radius-sm);
+    padding: 10px 22px;
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--white);
+    cursor: pointer;
+    transition: all 0.2s;
+    font-family: 'DM Sans', sans-serif;
+  }
+
+  .btn-form-next:hover { background: var(--navy-light); transform: translateY(-1px); }
+  .btn-form-next.gold { background: var(--gold); color: var(--navy); }
+  .btn-form-next.gold:hover { background: var(--gold-light); }
+
+  .btn-form-next svg { width: 16px; height: 16px; }
+
+  /* ====== SUCCESS STATE ====== */
+  .success-screen {
+    text-align: center;
+    padding: 3rem 2rem;
+  }
+
+  .success-icon {
+    width: 72px; height: 72px;
+    background: var(--success-bg);
+    border-radius: 50%;
+    display: flex; align-items: center; justify-content: center;
+    margin: 0 auto 1.5rem;
+  }
+
+  .success-icon svg { width: 32px; height: 32px; color: var(--success); }
+  .success-screen h2 { font-family: 'Playfair Display', serif; font-size: 1.5rem; color: var(--navy); margin-bottom: 0.5rem; }
+  .success-screen p { color: var(--text-muted); font-size: 14px; margin-bottom: 1.5rem; max-width: 400px; margin-left: auto; margin-right: auto; }
+
+  .summary-card {
+    background: var(--cream);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 1.25rem 1.5rem;
+    text-align: left;
+    margin-bottom: 1.5rem;
+  }
+
+  .summary-title {
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--text-light);
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    margin-bottom: 1rem;
+  }
+
+  .summary-row {
+    display: flex;
+    gap: 1rem;
+    margin-bottom: 8px;
+    font-size: 13.5px;
+  }
+
+  .summary-row .key { color: var(--text-light); min-width: 120px; flex-shrink: 0; }
+  .summary-row .val { color: var(--text); font-weight: 500; }
+
+  .wa-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 9px;
+    background: #25D366;
+    color: var(--white);
+    font-weight: 600;
+    font-size: 14px;
+    padding: 12px 24px;
+    border-radius: var(--radius-sm);
+    border: none;
+    cursor: pointer;
+    transition: all 0.2s;
+    text-decoration: none;
+    font-family: 'DM Sans', sans-serif;
+    margin-right: 10px;
+  }
+
+  .wa-btn:hover { background: #1da851; transform: translateY(-1px); }
+
+  /* ====== DASHBOARD / TABLE VIEW ====== */
+  .toolbar {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 1.25rem;
+    flex-wrap: wrap;
+    align-items: center;
+  }
+
+  .search-box {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    background: var(--white);
+    border: 1.5px solid var(--border-soft);
+    border-radius: var(--radius-sm);
+    padding: 8px 14px;
+    flex: 1;
+    min-width: 200px;
+    max-width: 340px;
+    transition: border-color 0.2s;
+  }
+
+  .search-box:focus-within { border-color: var(--gold); }
+
+  .search-box svg { width: 15px; height: 15px; color: var(--text-light); flex-shrink: 0; }
+
+  .search-box input {
+    border: none; background: transparent; outline: none;
+    font-size: 13.5px; color: var(--text);
+    width: 100%; padding: 0; box-shadow: none;
+  }
+
+  .filter-select {
+    padding: 8px 14px;
+    border: 1.5px solid var(--border-soft);
+    border-radius: var(--radius-sm);
+    font-size: 13px;
+    color: var(--text);
+    background: var(--white);
+    cursor: pointer;
+    min-width: 130px;
+  }
+
+  .filter-select:focus { border-color: var(--gold); outline: none; }
+
+  .btn-icon {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    padding: 8px 14px;
+    border: 1.5px solid var(--border-soft);
+    border-radius: var(--radius-sm);
+    background: var(--white);
+    font-size: 13px;
+    font-weight: 500;
+    color: var(--text-muted);
+    cursor: pointer;
+    transition: all 0.2s;
+    font-family: 'DM Sans', sans-serif;
+  }
+
+  .btn-icon:hover { border-color: var(--navy); color: var(--navy); }
+  .btn-icon svg { width: 15px; height: 15px; }
+
+  .data-table-wrap {
+    background: var(--white);
+    border: 1px solid var(--border-soft);
+    border-radius: var(--radius-lg);
+    overflow: hidden;
+    box-shadow: var(--shadow-sm);
+  }
+
+  .data-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 13.5px;
+  }
+
+  .data-table thead {
+    background: var(--cream);
+    border-bottom: 1px solid var(--border-soft);
+  }
+
+  .data-table th {
+    text-align: left;
+    padding: 11px 14px;
+    font-size: 11.5px;
+    font-weight: 600;
+    color: var(--text-muted);
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+    white-space: nowrap;
+  }
+
+  .data-table td {
+    padding: 12px 14px;
+    border-bottom: 1px solid var(--border-soft);
+    color: var(--text);
+    vertical-align: middle;
+  }
+
+  .data-table tr:last-child td { border-bottom: none; }
+  .data-table tr:hover td { background: rgba(201,168,76,0.04); }
+
+  .badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    padding: 3px 10px;
+    border-radius: 999px;
+    font-size: 11.5px;
+    font-weight: 600;
+    letter-spacing: 0.3px;
+  }
+
+  .badge.pending { background: var(--warning-bg); color: var(--warning); border: 1px solid rgba(183,121,31,0.2); }
+  .badge.diproses { background: var(--info-bg); color: var(--info); border: 1px solid rgba(43,108,176,0.2); }
+  .badge.revisi { background: var(--danger-bg); color: var(--danger); border: 1px solid rgba(197,48,48,0.2); }
+  .badge.selesai { background: var(--success-bg); color: var(--success); border: 1px solid rgba(45,122,79,0.2); }
+
+  .media-badge {
+    display: inline-flex;
+    align-items: center;
+    padding: 3px 9px;
+    border-radius: 5px;
+    font-size: 11px;
+    font-weight: 600;
+    background: rgba(13,27,42,0.08);
+    color: var(--navy);
+  }
+
+  .td-title { font-weight: 500; color: var(--navy); }
+  .td-sub { font-size: 12px; color: var(--text-light); margin-top: 2px; }
+
+  .td-actions { display: flex; gap: 6px; }
+
+  .action-btn {
+    width: 28px; height: 28px;
+    display: flex; align-items: center; justify-content: center;
+    border: 1px solid var(--border-soft);
+    border-radius: 6px;
+    background: transparent;
+    cursor: pointer;
+    transition: all 0.2s;
+    color: var(--text-muted);
+  }
+
+  .action-btn:hover { border-color: var(--gold); color: var(--gold); background: rgba(201,168,76,0.06); }
+  .action-btn svg { width: 14px; height: 14px; }
+
+  .table-empty {
+    text-align: center;
+    padding: 3rem 1rem;
+  }
+
+  .table-empty svg { width: 48px; height: 48px; color: var(--text-light); margin-bottom: 1rem; }
+  .table-empty h3 { font-size: 15px; color: var(--text-muted); font-weight: 500; margin-bottom: 6px; }
+  .table-empty p { font-size: 13px; color: var(--text-light); }
+
+  /* ====== STATUS SELECTOR ====== */
+  .status-select {
+    padding: 4px 10px;
+    border: 1px solid var(--border-soft);
+    border-radius: 999px;
+    font-size: 12px;
+    font-weight: 600;
+    cursor: pointer;
+    outline: none;
+    font-family: 'DM Sans', sans-serif;
+  }
+
+  /* ====== MODAL ====== */
+  .modal-overlay {
+    display: none;
+    position: fixed; inset: 0;
+    background: rgba(0,0,0,0.5);
+    z-index: 200;
+    align-items: center;
+    justify-content: center;
+    padding: 1rem;
+  }
+
+  .modal-overlay.open { display: flex; }
+
+  .modal-box {
+    background: var(--white);
+    border-radius: var(--radius-xl);
+    width: 100%; max-width: 580px;
+    max-height: 85vh;
+    overflow-y: auto;
+    box-shadow: var(--shadow-lg);
+  }
+
+  .modal-head {
+    padding: 1.5rem 2rem 1.25rem;
+    border-bottom: 1px solid var(--border-soft);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  .modal-head h3 { font-family: 'Playfair Display', serif; font-size: 1.1rem; color: var(--navy); }
+  .modal-close { cursor: pointer; color: var(--text-light); transition: color 0.2s; }
+  .modal-close:hover { color: var(--danger); }
+  .modal-close svg { width: 20px; height: 20px; }
+  .modal-body { padding: 1.5rem 2rem; }
+  .modal-foot { padding: 1.25rem 2rem; border-top: 1px solid var(--border-soft); display: flex; gap: 10px; justify-content: flex-end; }
+
+  .modal-detail-row {
+    display: grid;
+    grid-template-columns: 140px 1fr;
+    gap: 8px 16px;
+    margin-bottom: 10px;
+    font-size: 13.5px;
+    align-items: start;
+  }
+
+  .modal-detail-key { color: var(--text-light); font-weight: 500; }
+  .modal-detail-val { color: var(--text); font-weight: 500; word-break: break-word; }
+
+  .modal-section-title {
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    color: var(--text-light);
+    text-transform: uppercase;
+    margin: 1.5rem 0 0.75rem;
+    padding-bottom: 6px;
+    border-bottom: 1px solid var(--border-soft);
+  }
+
+  /* ====== TOAST ====== */
+  .toast {
+    position: fixed;
+    bottom: 1.5rem; right: 1.5rem;
+    background: var(--navy);
+    color: var(--white);
+    padding: 12px 18px;
+    border-radius: var(--radius-sm);
+    font-size: 13.5px;
+    font-weight: 500;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    z-index: 999;
+    transform: translateY(100px);
+    opacity: 0;
+    transition: all 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+    box-shadow: var(--shadow-md);
+    max-width: 320px;
+  }
+
+  .toast.show { transform: translateY(0); opacity: 1; }
+  .toast svg { width: 16px; height: 16px; flex-shrink: 0; }
+  .toast.success svg { color: #68D391; }
+
+  /* ====== INTEGRATION INFO ====== */
+  .integration-bar {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin-bottom: 2rem;
+  }
+
+  .integration-chip {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    padding: 8px 14px;
+    background: var(--white);
+    border: 1px solid var(--border-soft);
+    border-radius: var(--radius-sm);
+    font-size: 13px;
+    font-weight: 500;
+    color: var(--text);
+    box-shadow: var(--shadow-sm);
+  }
+
+  .integration-chip .dot {
+    width: 7px; height: 7px;
+    border-radius: 50%;
+    background: var(--success);
+    animation: pulse 2s infinite;
+  }
+
+  @keyframes pulse {
+    0%, 100% { opacity: 1; }
+    50% { opacity: 0.4; }
+  }
+
+  /* ====== LOADING ====== */
+  .spinner {
+    width: 18px; height: 18px;
+    border: 2px solid rgba(255,255,255,0.3);
+    border-top-color: var(--white);
+    border-radius: 50%;
+    animation: spin 0.7s linear infinite;
+    display: inline-block;
+  }
+
+  @keyframes spin { to { transform: rotate(360deg); } }
+
+  /* ====== RESPONSIVE ====== */
+  @media (max-width: 768px) {
+    .main-wrap { padding: 1rem 1rem 3rem; }
+    .hero { padding: 2rem 1.5rem; border-radius: var(--radius-lg); }
+    .hero::after { font-size: 100px; right: 1rem; }
+    .field-group.cols-2, .field-group.cols-3 { grid-template-columns: 1fr; }
+    .form-body { padding: 1.25rem; }
+    .header-nav { display: none; }
+    .steps-indicator { gap: 2px; }
+    .step-item { padding: 8px 6px; font-size: 11px; }
+    .stats-row { grid-template-columns: 1fr 1fr; }
+    .data-table-wrap { overflow-x: auto; }
+    .modal-detail-row { grid-template-columns: 1fr; }
+  }
+
+  @media (max-width: 480px) {
+    .hero h1 { font-size: 1.5rem; }
+    .hero-cta { flex-direction: column; }
+    .hero-cta a, .hero-cta button { width: 100%; justify-content: center; }
+    .stats-row { grid-template-columns: 1fr; }
+  }
+
+  /* Utility */
+  .hidden { display: none !important; }
+  .text-gold { color: var(--gold); }
+  .mt-1 { margin-top: 0.5rem; }
+  .mt-2 { margin-top: 1rem; }
+</style>
+</head>
+<body>
+
+<!-- HEADER -->
+<header class="site-header">
+  <div class="header-inner">
+    <a href="#" class="logo" onclick="showView('home'); return false;">
+      <div class="logo-emblem">SA</div>
+      <div class="logo-text">
+        <div class="brand">Sharia Awards 2026</div>
+        <div class="tagline">Sistem Brief Konten</div>
+      </div>
+    </a>
+    <nav class="header-nav">
+      <button class="nav-btn active" id="nav-home" onclick="showView('home')">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+        Beranda
+      </button>
+      <button class="nav-btn" id="nav-form" onclick="showView('form')">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10 9 9 9 8 9"/></svg>
+        Ajukan Brief
+      </button>
+      <button class="nav-btn" id="nav-dashboard" onclick="showView('dashboard')">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/></svg>
+        Dashboard
+      </button>
+    </nav>
+  </div>
+</header>
+
+<!-- ====== HOME VIEW ====== -->
+<div class="main-wrap">
+  <div id="view-home" class="view active">
+
+    <div class="hero">
+      <div class="hero-badge">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:13px;height:13px"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+        Portal Resmi Brief Konten
+      </div>
+      <h1>Sistem Pengajuan <span>Brief Konten</span><br>Sharia Awards 2026</h1>
+      <p>Platform terintegrasi untuk mendata, mengelola, dan memonitor seluruh pengajuan konten dari seluruh divisi secara efisien.</p>
+      <div class="hero-cta">
+        <button class="btn-primary" onclick="showView('form')">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" style="width:16px;height:16px"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+          Ajukan Brief Baru
+        </button>
+        <button class="btn-secondary" onclick="showView('dashboard')">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:16px;height:16px"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/></svg>
+          Lihat Dashboard
+        </button>
+      </div>
+    </div>
+
+    <div class="integration-bar">
+      <div class="integration-chip"><div class="dot"></div> Google Spreadsheet Terhubung</div>
+      <div class="integration-chip"><div class="dot"></div> Google Drive Terhubung</div>
+      <div class="integration-chip"><div class="dot"></div> WhatsApp Notifikasi Aktif</div>
+    </div>
+
+    <div class="stats-row" id="stats-row">
+      <div class="stat-card">
+        <div class="stat-label">Total Pengajuan</div>
+        <div class="stat-value" id="stat-total">0</div>
+        <div class="stat-sub">Seluruh brief masuk</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-label">Pending</div>
+        <div class="stat-value" id="stat-pending" style="color:var(--warning)">0</div>
+        <div class="stat-sub warn">Menunggu diproses</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-label">Diproses</div>
+        <div class="stat-value" id="stat-diproses" style="color:var(--info)">0</div>
+        <div class="stat-sub">Sedang dikerjakan</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-label">Selesai</div>
+        <div class="stat-value" id="stat-selesai" style="color:var(--success)">0</div>
+        <div class="stat-sub up">Brief completed</div>
+      </div>
+    </div>
+
+    <div class="section-head">
+      <h2 class="section-title">Pengajuan Terbaru</h2>
+      <button class="btn-icon" onclick="showView('dashboard')">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"/></svg>
+        Lihat Semua
+      </button>
+    </div>
+
+    <div class="data-table-wrap">
+      <table class="data-table" id="home-table">
+        <thead>
+          <tr>
+            <th>No.</th>
+            <th>Tanggal</th>
+            <th>Pengaju</th>
+            <th>Divisi</th>
+            <th>Judul Konten</th>
+            <th>Jenis Media</th>
+            <th>Deadline</th>
+            <th>Status</th>
+          </tr>
+        </thead>
+        <tbody id="home-table-body">
+          <tr>
+            <td colspan="8">
+              <div class="table-empty">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+                <h3>Belum ada pengajuan brief</h3>
+                <p>Klik "Ajukan Brief Baru" untuk memulai</p>
+              </div>
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+  </div>
+
+  <!-- ====== FORM VIEW ====== -->
+  <div id="view-form" class="view">
+
+    <div class="section-head" style="margin-bottom:1.5rem">
+      <button class="btn-form-prev" onclick="showView('home')" style="font-size:13px">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:15px;height:15px"><polyline points="15 18 9 12 15 6"/></svg>
+        Kembali
+      </button>
+    </div>
+
+    <!-- FORM CARD -->
+    <div class="form-card" id="form-card">
+      <div class="form-header">
+        <div class="form-header-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10 9 9 9 8 9"/></svg>
+        </div>
+        <div class="form-header-text">
+          <h2>Form Pengajuan Brief Konten</h2>
+          <p>Sharia Awards 2026 — Isi seluruh data dengan lengkap dan benar</p>
+        </div>
+      </div>
+
+      <div class="form-body">
+        <!-- Steps -->
+        <div class="steps-indicator">
+          <div class="step-item active" id="step-tab-1" onclick="goToStep(1)">
+            <div class="step-num"><span>1</span></div>
+            <span>Info Pengaju</span>
+          </div>
+          <div class="step-item" id="step-tab-2" onclick="goToStep(2)">
+            <div class="step-num"><span>2</span></div>
+            <span>Detail Brief</span>
+          </div>
+          <div class="step-item" id="step-tab-3" onclick="goToStep(3)">
+            <div class="step-num"><span>3</span></div>
+            <span>Aset & Waktu</span>
+          </div>
+        </div>
+
+        <!-- PAGE 1: Info Pengaju -->
+        <div class="form-page active" id="form-page-1">
+          <div class="form-divider"><span>Informasi Pengaju</span></div>
+          <div class="field-group cols-2">
+            <div class="field">
+              <label class="field-label">Tanggal Pengajuan <span class="req">*</span></label>
+              <input type="date" id="f-tanggal" required>
+            </div>
+            <div class="field">
+              <label class="field-label">Divisi Pengaju <span class="req">*</span></label>
+              <select id="f-divisi" required>
+                <option value="">— Pilih Divisi —</option>
+                <option>Acara</option>
+                <option>Pendanaan</option>
+                <option>Media</option>
+                <option>Logistik</option>
+                <option>Konsumsi</option>
+                <option>Humas</option>
+                <option>BPH</option>
+                <option>Divisi Lainnya</option>
+              </select>
+            </div>
+          </div>
+          <div class="field-group cols-2">
+            <div class="field">
+              <label class="field-label">Nama Pengaju <span class="req">*</span></label>
+              <input type="text" id="f-nama" placeholder="Nama lengkap Anda" required>
+            </div>
+            <div class="field">
+              <label class="field-label">Nomor WhatsApp <span class="req">*</span></label>
+              <input type="tel" id="f-wa" placeholder="08xx-xxxx-xxxx" required>
+              <span class="field-hint">Digunakan untuk notifikasi konfirmasi</span>
+            </div>
+          </div>
+          <div class="form-nav">
+            <button class="btn-form-prev" disabled>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:16px;height:16px"><polyline points="15 18 9 12 15 6"/></svg>
+              Sebelumnya
+            </button>
+            <button class="btn-form-next" onclick="nextStep(1)">
+              Selanjutnya
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"/></svg>
+            </button>
+          </div>
+        </div>
+
+        <!-- PAGE 2: Detail Brief -->
+        <div class="form-page" id="form-page-2">
+          <div class="form-divider"><span>Detail Brief Konten</span></div>
+          <div class="field-group">
+            <div class="field">
+              <label class="field-label">Jenis Media <span class="req">*</span></label>
+              <div class="radio-group" id="media-group">
+                <label class="radio-pill"><input type="radio" name="media" value="Instagram Feed"><div class="radio-dot"></div>Instagram Feed</label>
+                <label class="radio-pill"><input type="radio" name="media" value="Instagram Story"><div class="radio-dot"></div>Instagram Story</label>
+                <label class="radio-pill"><input type="radio" name="media" value="Instagram Reels"><div class="radio-dot"></div>Instagram Reels</label>
+                <label class="radio-pill"><input type="radio" name="media" value="Banner"><div class="radio-dot"></div>Banner</label>
+                <label class="radio-pill lainnya-pill"><input type="radio" name="media" value="Lainnya"><div class="radio-dot"></div>Lainnya</label>
+              </div>
+              <div class="conditional-field hidden" id="media-lainnya-field" style="margin-top:8px">
+                <input type="text" id="f-media-lainnya" placeholder="Jelaskan jenis media...">
+              </div>
+            </div>
+          </div>
+          <div class="field-group">
+            <div class="field">
+              <label class="field-label">Cetak? <span class="req">*</span></label>
+              <div class="radio-group" id="cetak-group">
+                <label class="radio-pill"><input type="radio" name="cetak" value="Tidak"><div class="radio-dot"></div>Tidak Dicetak</label>
+                <label class="radio-pill"><input type="radio" name="cetak" value="Cetak"><div class="radio-dot"></div>Dicetak</label>
+              </div>
+              <div class="conditional-field hidden" id="cetak-field" style="margin-top:8px">
+                <input type="text" id="f-ukuran-cetak" placeholder="Contoh: A3, 60x160 cm, dll...">
+              </div>
+            </div>
+          </div>
+          <div class="field-group">
+            <div class="field">
+              <label class="field-label">Judul / Headline <span class="req">*</span></label>
+              <input type="text" id="f-judul" placeholder="Judul utama konten...">
+            </div>
+          </div>
+          <div class="field-group">
+            <div class="field">
+              <label class="field-label">Subjudul / Subheadline</label>
+              <input type="text" id="f-subjudul" placeholder="Subjudul atau tagline (opsional)">
+            </div>
+          </div>
+          <div class="field-group">
+            <div class="field">
+              <label class="field-label">Isi Konten <span class="req">*</span></label>
+              <textarea id="f-isi" rows="4" placeholder="Tuliskan deskripsi isi konten secara lengkap..."></textarea>
+            </div>
+          </div>
+          <div class="form-nav">
+            <button class="btn-form-prev" onclick="prevStep(2)">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:16px;height:16px"><polyline points="15 18 9 12 15 6"/></svg>
+              Sebelumnya
+            </button>
+            <button class="btn-form-next" onclick="nextStep(2)">
+              Selanjutnya
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"/></svg>
+            </button>
+          </div>
+        </div>
+
+        <!-- PAGE 3: Aset & Waktu -->
+        <div class="form-page" id="form-page-3">
+          <div class="form-divider"><span>Aset & Jadwal</span></div>
+          <div class="field-group">
+            <div class="field">
+              <label class="field-label">Upload Foto / File Pendukung</label>
+              <div class="upload-zone" id="upload-zone" ondragover="handleDragOver(event)" ondragleave="handleDragLeave(event)" ondrop="handleDrop(event)">
+                <input type="file" id="f-files" multiple accept="image/*,.pdf,.ai,.psd,.doc,.docx" onchange="handleFiles(this.files)">
+                <svg class="upload-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><polyline points="16 16 12 12 8 16"/><line x1="12" y1="12" x2="12" y2="21"/><path d="M20.39 18.39A5 5 0 0018 9h-1.26A8 8 0 103 16.3"/></svg>
+                <div class="upload-title">Drag & drop file di sini</div>
+                <div class="upload-sub">atau klik untuk pilih file · JPG, PNG, PDF, AI, PSD</div>
+              </div>
+              <div class="file-preview" id="file-preview"></div>
+            </div>
+          </div>
+          <div class="field-group">
+            <div class="field">
+              <label class="field-label">Link Aset (Google Drive / Dropbox dll)</label>
+              <input type="url" id="f-link-aset" placeholder="https://drive.google.com/...">
+              <span class="field-hint">Masukkan link aset yang sudah diupload sebelumnya</span>
+            </div>
+          </div>
+          <div class="field-group">
+            <div class="field">
+              <label class="field-label">Keterangan Tambahan</label>
+              <textarea id="f-keterangan" rows="3" placeholder="Informasi tambahan yang perlu diketahui tim konten..."></textarea>
+            </div>
+          </div>
+          <div class="form-divider"><span>Waktu & Jadwal</span></div>
+          <div class="field-group cols-2">
+            <div class="field">
+              <label class="field-label">Waktu Acara</label>
+              <input type="text" id="f-waktu-acara" placeholder="Contoh: 09.00 – 17.00 WIB">
+            </div>
+            <div class="field">
+              <label class="field-label">Tempat Acara</label>
+              <input type="text" id="f-tempat-acara" placeholder="Nama venue / lokasi">
+            </div>
+          </div>
+          <div class="field-group cols-2">
+            <div class="field">
+              <label class="field-label">Deadline Konten <span class="req">*</span></label>
+              <input type="date" id="f-deadline" required>
+            </div>
+            <div class="field">
+              <label class="field-label">Jadwal Posting / Post Date</label>
+              <input type="date" id="f-post-date">
+            </div>
+          </div>
+          <div class="form-nav">
+            <button class="btn-form-prev" onclick="prevStep(3)">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:16px;height:16px"><polyline points="15 18 9 12 15 6"/></svg>
+              Sebelumnya
+            </button>
+            <button class="btn-form-next gold" onclick="submitForm()" id="submit-btn">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+              Kirim Pengajuan
+            </button>
+          </div>
+        </div>
+
+        <!-- SUCCESS -->
+        <div class="form-page" id="form-page-success">
+          <div class="success-screen">
+            <div class="success-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+            </div>
+            <h2>Brief Berhasil Dikirim!</h2>
+            <p>Data Anda telah tersimpan ke Google Spreadsheet. Segera konfirmasi melalui WhatsApp agar brief segera diproses.</p>
+            <div class="summary-card" id="success-summary"></div>
+            <div>
+              <a id="wa-confirm-btn" class="wa-btn" href="#" target="_blank">
+                <svg viewBox="0 0 24 24" fill="currentColor" style="width:18px;height:18px"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.123.554 4.118 1.528 5.851L.057 23.882l6.195-1.622A11.946 11.946 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818a9.818 9.818 0 01-5.015-1.374l-.36-.213-3.727.977.998-3.647-.234-.374A9.818 9.818 0 1112 21.818z"/></svg>
+                Konfirmasi via WhatsApp
+              </a>
+              <button class="btn-form-prev" onclick="resetForm()" style="margin-top:12px">
+                Ajukan Brief Lain
+              </button>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <!-- ====== DASHBOARD VIEW ====== -->
+  <div id="view-dashboard" class="view">
+    <div class="section-head">
+      <h2 class="section-title">Dashboard Content Manager</h2>
+      <button class="btn-primary" onclick="showView('form')" style="font-size:13px;padding:9px 18px">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" style="width:14px;height:14px"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+        Brief Baru
+      </button>
+    </div>
+
+    <div class="stats-row" style="margin-bottom:1.5rem">
+      <div class="stat-card">
+        <div class="stat-label">Total Pengajuan</div>
+        <div class="stat-value" id="dash-total">0</div>
+        <div class="stat-sub">Semua brief</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-label">Pending</div>
+        <div class="stat-value" id="dash-pending" style="color:var(--warning)">0</div>
+        <div class="stat-sub warn">Menunggu diproses</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-label">Diproses</div>
+        <div class="stat-value" id="dash-diproses" style="color:var(--info)">0</div>
+        <div class="stat-sub">Sedang dikerjakan</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-label">Revisi</div>
+        <div class="stat-value" id="dash-revisi" style="color:var(--danger)">0</div>
+        <div class="stat-sub">Perlu revisi</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-label">Selesai</div>
+        <div class="stat-value" id="dash-selesai" style="color:var(--success)">0</div>
+        <div class="stat-sub up">Completed</div>
+      </div>
+    </div>
+
+    <div class="toolbar">
+      <div class="search-box">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+        <input type="text" id="search-input" placeholder="Cari judul, pengaju, divisi..." oninput="filterTable()">
+      </div>
+      <select class="filter-select" id="filter-divisi" onchange="filterTable()">
+        <option value="">Semua Divisi</option>
+        <option>Acara</option>
+        <option>Pendanaan</option>
+        <option>Media</option>
+        <option>Logistik</option>
+        <option>Konsumsi</option>
+        <option>Humas</option>
+        <option>BPH</option>
+        <option>Divisi Lainnya</option>
+      </select>
+      <select class="filter-select" id="filter-status" onchange="filterTable()">
+        <option value="">Semua Status</option>
+        <option value="Pending">Pending</option>
+        <option value="Diproses">Diproses</option>
+        <option value="Revisi">Revisi</option>
+        <option value="Selesai">Selesai</option>
+      </select>
+      <select class="filter-select" id="filter-media" onchange="filterTable()">
+        <option value="">Semua Media</option>
+        <option>Instagram Feed</option>
+        <option>Instagram Story</option>
+        <option>Instagram Reels</option>
+        <option>Banner</option>
+        <option>Lainnya</option>
+      </select>
+      <button class="btn-icon" onclick="exportCSV()">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+        Export CSV
+      </button>
+    </div>
+
+    <div class="data-table-wrap">
+      <table class="data-table" id="dash-table">
+        <thead>
+          <tr>
+            <th>No.</th>
+            <th>Tanggal</th>
+            <th>Pengaju</th>
+            <th>Divisi</th>
+            <th>Judul Konten</th>
+            <th>Media</th>
+            <th>Deadline</th>
+            <th>Post Date</th>
+            <th>Status</th>
+            <th>Aksi</th>
+          </tr>
+        </thead>
+        <tbody id="dash-table-body">
+          <tr>
+            <td colspan="10">
+              <div class="table-empty">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+                <h3>Belum ada data pengajuan</h3>
+                <p>Brief yang diajukan akan muncul di sini</p>
+              </div>
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</div>
+
+<!-- DETAIL MODAL -->
+<div class="modal-overlay" id="detail-modal">
+  <div class="modal-box">
+    <div class="modal-head">
+      <h3>Detail Brief Konten</h3>
+      <div class="modal-close" onclick="closeModal()">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+      </div>
+    </div>
+    <div class="modal-body" id="modal-body-content"></div>
+    <div class="modal-foot">
+      <button class="btn-form-prev" onclick="closeModal()">Tutup</button>
+      <a id="modal-wa-btn" class="wa-btn" href="#" target="_blank" style="font-size:13px;padding:9px 16px">
+        <svg viewBox="0 0 24 24" fill="currentColor" style="width:15px;height:15px"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.123.554 4.118 1.528 5.851L.057 23.882l6.195-1.622A11.946 11.946 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818a9.818 9.818 0 01-5.015-1.374l-.36-.213-3.727.977.998-3.647-.234-.374A9.818 9.818 0 1112 21.818z"/></svg>
+        WhatsApp
+      </a>
+    </div>
+  </div>
+</div>
+
+<!-- TOAST -->
+<div class="toast" id="toast">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+  <span id="toast-msg">Berhasil</span>
+</div>
+
+<script>
+// ╔══════════════════════════════════════════════════════════════╗
+// ║                  ⚙️  KONFIGURASI UTAMA                       ║
+// ║  Isi ketiga variabel di bawah sebelum digunakan              ║
+// ╚══════════════════════════════════════════════════════════════╝
+
+// 1️⃣  URL Google Spreadsheet (buka spreadsheet → salin URL dari address bar)
+const SPREADSHEET_URL = 'https://docs.google.com/spreadsheets/d/1yk5mj1a8jU37ezVC1-Ngg29dwCTM_DDZtwQsp9g8hN0/edit?gid=0#gid=0';
+
+// 2️⃣  URL Folder Google Drive tempat file aset akan diunggah
+//     (buka folder → klik Share → Copy Link, atau salin dari address bar)
+const DRIVE_FOLDER_URL = 'Ghttps://drive.google.com/drive/folders/1Neu7CAXs535gnethItt1b7tqz44OEKhr';
+
+// 3️⃣  Nomor WhatsApp Admin (format internasional tanpa + dan spasi)
+//     Contoh Indonesia: 628123456789
+const WA_ADMIN = '6282131482263'; // contoh: '628123456789'
+
+// 4️⃣  URL Google Apps Script Web App
+//     Langkah: buka Apps Script → Deploy → New Deployment → Web App
+//     → Execute as: Me | Who has access: Anyone → Deploy → salin URL
+const APPS_SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbycyqIx1ry_ohhg6kbib3gpiM5z0DOHaRlAb6vbVsq2ung92nhccseOy16M2CFcCEgl/exec';
+
+// ====== STATE ======
+let briefs = JSON.parse(localStorage.getItem('briefs_sa2026') || '[]');
+let currentStep = 1;
+let uploadedFiles = [];
+let currentDetail = null;
+
+// ====== NAVIGATION ======
+function showView(name) {
+  document.querySelectorAll('.view').forEach(v => v.classList.remove('active'));
+  document.querySelectorAll('.nav-btn').forEach(b => b.classList.remove('active'));
+  document.getElementById('view-' + name).classList.add('active');
+  const navBtn = document.getElementById('nav-' + name);
+  if (navBtn) navBtn.classList.add('active');
+  if (name === 'home' || name === 'dashboard') renderTables();
+  updateStats();
+  window.scrollTo({ top: 0, behavior: 'smooth' });
+}
+
+// ====== STEPS ======
+function goToStep(n) {
+  if (n > currentStep) return;
+  setStep(n);
+}
+
+function setStep(n) {
+  document.querySelectorAll('.form-page').forEach(p => p.classList.remove('active'));
+  document.querySelectorAll('.step-item').forEach((t, i) => {
+    t.classList.remove('active', 'done');
+    if (i + 1 < n) t.classList.add('done');
+    if (i + 1 === n) t.classList.add('active');
+  });
+  document.getElementById('form-page-' + n).classList.add('active');
+  currentStep = n;
+}
+
+function nextStep(n) {
+  if (!validateStep(n)) return;
+  setStep(n + 1);
+  window.scrollTo({ top: 0, behavior: 'smooth' });
+}
+
+function prevStep(n) {
+  setStep(n - 1);
+  window.scrollTo({ top: 0, behavior: 'smooth' });
+}
+
+function validateStep(n) {
+  if (n === 1) {
+    const tanggal = document.getElementById('f-tanggal').value;
+    const nama = document.getElementById('f-nama').value.trim();
+    const wa = document.getElementById('f-wa').value.trim();
+    const divisi = document.getElementById('f-divisi').value;
+    if (!tanggal || !nama || !wa || !divisi) {
+      showToast('Harap lengkapi semua field wajib', false);
+      return false;
+    }
+  }
+  if (n === 2) {
+    const media = document.querySelector('input[name="media"]:checked');
+    const judul = document.getElementById('f-judul').value.trim();
+    const isi = document.getElementById('f-isi').value.trim();
+    if (!media || !judul || !isi) {
+      showToast('Harap lengkapi Jenis Media, Judul, dan Isi Konten', false);
+      return false;
+    }
+  }
+  return true;
+}
+
+// ====== RADIO PILLS ======
+document.querySelectorAll('.radio-pill').forEach(pill => {
+  pill.addEventListener('click', function() {
+    const name = this.querySelector('input').name;
+    document.querySelectorAll(`input[name="${name}"]`).forEach(r => {
+      r.closest('.radio-pill').classList.remove('selected');
+    });
+    this.classList.add('selected');
+    this.querySelector('input').checked = true;
+
+    if (name === 'media') {
+      const val = this.querySelector('input').value;
+      const field = document.getElementById('media-lainnya-field');
+      field.classList.toggle('hidden', val !== 'Lainnya');
+      field.classList.toggle('visible', val === 'Lainnya');
+    }
+    if (name === 'cetak') {
+      const val = this.querySelector('input').value;
+      const field = document.getElementById('cetak-field');
+      field.classList.toggle('hidden', val !== 'Cetak');
+      field.classList.toggle('visible', val === 'Cetak');
+    }
+  });
+});
+
+// ====== FILE UPLOAD ======
+function handleFiles(files) {
+  Array.from(files).forEach(f => {
+    if (!uploadedFiles.find(e => e.name === f.name)) {
+      uploadedFiles.push(f);
+    }
+  });
+  renderFilePreviews();
+}
+
+function handleDragOver(e) {
+  e.preventDefault();
+  document.getElementById('upload-zone').classList.add('drag-over');
+}
+
+function handleDragLeave() {
+  document.getElementById('upload-zone').classList.remove('drag-over');
+}
+
+function handleDrop(e) {
+  e.preventDefault();
+  handleDragLeave();
+  handleFiles(e.dataTransfer.files);
+}
+
+function renderFilePreviews() {
+  const container = document.getElementById('file-preview');
+  container.innerHTML = uploadedFiles.map((f, i) => `
+    <div class="file-chip">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:13px;height:13px;flex-shrink:0"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+      <span>${f.name}</span>
+      <div class="file-chip-remove" onclick="removeFile(${i})">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+      </div>
+    </div>
+  `).join('');
+}
+
+function removeFile(i) {
+  uploadedFiles.splice(i, 1);
+  renderFilePreviews();
+}
+
+// ====== SUBMIT ======
+async function submitForm() {
+  const deadline = document.getElementById('f-deadline').value;
+  if (!deadline) { showToast('Harap isi Deadline Konten', false); return; }
+
+  const mediaEl = document.querySelector('input[name="media"]:checked');
+  const cetakEl = document.querySelector('input[name="cetak"]:checked');
+  const mediaVal = mediaEl ? (mediaEl.value === 'Lainnya' ? document.getElementById('f-media-lainnya').value || 'Lainnya' : mediaEl.value) : '';
+
+  const btn = document.getElementById('submit-btn');
+  const briefId = 'SA-' + Date.now();
+
+  const brief = {
+    action      : 'submitBrief',
+    id          : briefId,
+    no          : briefs.length + 1,
+    tanggal     : document.getElementById('f-tanggal').value,
+    nama        : document.getElementById('f-nama').value.trim(),
+    wa          : document.getElementById('f-wa').value.trim(),
+    divisi      : document.getElementById('f-divisi').value,
+    media       : mediaVal,
+    cetak       : cetakEl ? cetakEl.value : 'Tidak',
+    ukuranCetak : document.getElementById('f-ukuran-cetak').value.trim(),
+    judul       : document.getElementById('f-judul').value.trim(),
+    subjudul    : document.getElementById('f-subjudul').value.trim(),
+    isi         : document.getElementById('f-isi').value.trim(),
+    linkAset    : document.getElementById('f-link-aset').value.trim(),
+    keterangan  : document.getElementById('f-keterangan').value.trim(),
+    waktuAcara  : document.getElementById('f-waktu-acara').value.trim(),
+    tempatAcara : document.getElementById('f-tempat-acara').value.trim(),
+    deadline    : deadline,
+    postDate    : document.getElementById('f-post-date').value,
+    filesCount  : uploadedFiles.length,
+    fileNames   : uploadedFiles.map(f => f.name).join(', '),
+    status      : 'Pending',
+    submittedAt : new Date().toISOString(),
+    files       : [], // akan diisi base64 di bawah
+  };
+
+  // ── Konversi file ke Base64 ──────────────────────────────
+  if (uploadedFiles.length > 0) {
+    btn.innerHTML = '<div class="spinner"></div> Memproses file...';
+    btn.disabled = true;
+    try {
+      brief.files = await Promise.all(uploadedFiles.map(fileToBase64));
+    } catch(err) {
+      showToast('Gagal membaca file: ' + err.message, false);
+      btn.innerHTML = `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg> Kirim Pengajuan`;
+      btn.disabled = false;
+      return;
+    }
+  }
+
+  // ── Kirim ke Google Apps Script ──────────────────────────
+  btn.innerHTML = '<div class="spinner"></div> Mengirim ke server...';
+  btn.disabled = true;
+
+  let serverResponse = null;
+  const isValidUrl = APPS_SCRIPT_URL && APPS_SCRIPT_URL.startsWith('https://script.google.com');
+  if (isValidUrl) {
+    try {
+      setSubmitProgress('Mengirim data & file ke Google Drive...', 40);
+      // ⚠️  PENTING: Apps Script tidak support preflight CORS.
+      //     Wajib pakai Content-Type: text/plain agar tidak trigger preflight OPTIONS.
+      //     Data tetap dikirim sebagai JSON string di body.
+      const res = await fetch(APPS_SCRIPT_URL, {
+        method      : 'POST',
+        body        : JSON.stringify(brief),
+        headers     : { 'Content-Type': 'text/plain' },
+        redirect    : 'follow',
+      });
+      const text = await res.text();
+      try {
+        serverResponse = JSON.parse(text);
+      } catch(_) {
+        // Apps Script kadang return HTML error — tangkap sebagai error
+        throw new Error('Respons tidak valid dari server: ' + text.substring(0, 120));
+      }
+
+      if (serverResponse.status === 'success') {
+        setSubmitProgress('Menyimpan ke Spreadsheet...', 80);
+        if (serverResponse.folderUrl) brief.driveFolderUrl = serverResponse.folderUrl;
+        if (serverResponse.filesUploaded !== undefined) brief.filesUploaded = serverResponse.filesUploaded;
+        setSubmitProgress('Selesai!', 100);
+      } else {
+        console.warn('Server error:', serverResponse.message);
+        showToast('⚠️ Backend: ' + (serverResponse.message || 'Gagal'), false);
+      }
+    } catch(err) {
+      console.warn('Fetch error:', err.message);
+      showToast('⚠️ Koneksi server gagal — data disimpan lokal saja. (' + err.message + ')', false);
+    }
+  } else {
+    // APPS_SCRIPT_URL belum diisi — simpan lokal saja
+    await new Promise(r => setTimeout(r, 800));
+  }
+
+  // ── Simpan lokal (offline-first) ─────────────────────────
+  // Hapus data base64 sebelum simpan ke localStorage (hemat space)
+  const localBrief = Object.assign({}, brief);
+  delete localBrief.files;
+  briefs.push(localBrief);
+  localStorage.setItem('briefs_sa2026', JSON.stringify(briefs));
+
+  // ── Tampilkan sukses ──────────────────────────────────────
+  const waMsg = buildWAMessage(brief, serverResponse);
+  document.getElementById('wa-confirm-btn').href = `https://wa.me/${WA_ADMIN}?text=${encodeURIComponent(waMsg)}`;
+  renderSuccessSummary(brief, serverResponse);
+
+  document.querySelectorAll('.form-page').forEach(p => p.classList.remove('active'));
+  document.querySelectorAll('.step-item').forEach(t => { t.classList.remove('active'); t.classList.add('done'); });
+  document.getElementById('form-page-success').classList.add('active');
+  clearSubmitProgress();
+
+  updateStats();
+  showToast('Brief berhasil dikirim!');
+
+  btn.innerHTML = `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg> Kirim Pengajuan`;
+  btn.disabled = false;
+}
+
+// ── Konversi File → Base64 object ────────────────────────────
+function fileToBase64(file) {
+  return new Promise((resolve, reject) => {
+    const MAX_MB = 20;
+    if (file.size > MAX_MB * 1024 * 1024) {
+      reject(new Error(file.name + ' melebihi batas ' + MAX_MB + 'MB'));
+      return;
+    }
+    const reader = new FileReader();
+    reader.onload  = () => resolve({
+      name    : file.name,
+      mimeType: file.type || 'application/octet-stream',
+      base64  : reader.result.split(',')[1], // strip "data:...;base64,"
+      size    : file.size,
+    });
+    reader.onerror = () => reject(new Error('Gagal membaca ' + file.name));
+    reader.readAsDataURL(file);
+  });
+}
+
+// ── Progress UI ───────────────────────────────────────────────
+function setSubmitProgress(msg, pct) {
+  let bar = document.getElementById('submit-progress');
+  if (!bar) {
+    bar = document.createElement('div');
+    bar.id = 'submit-progress';
+    bar.style.cssText = 'margin-top:12px;font-size:12px;color:var(--text-muted);';
+    document.getElementById('submit-btn').insertAdjacentElement('afterend', bar);
+  }
+  bar.innerHTML = `
+    <div style="margin-bottom:5px">${msg}</div>
+    <div style="height:4px;background:var(--border-soft);border-radius:2px;overflow:hidden">
+      <div style="height:100%;width:${pct}%;background:var(--gold);transition:width 0.4s;border-radius:2px"></div>
+    </div>`;
+}
+
+function clearSubmitProgress() {
+  const bar = document.getElementById('submit-progress');
+  if (bar) bar.remove();
+}
+
+function buildWAMessage(b) {
+  return `Halo Admin, saya telah mengajukan brief konten untuk *Sharia Awards 2026*.
+
+*Nama:* ${b.nama}
+*Divisi:* ${b.divisi}
+*Nomor Brief:* ${b.id}
+*Tanggal Pengajuan:* ${formatDate(b.tanggal)}
+
+*Judul Konten:* ${b.judul}
+*Jenis Media:* ${b.media}
+*Cetak:* ${b.cetak}${b.ukuranCetak ? ' (' + b.ukuranCetak + ')' : ''}
+*Deadline:* ${formatDate(b.deadline)}
+${b.postDate ? '*Jadwal Post:* ' + formatDate(b.postDate) + '\n' : ''}${b.linkAset ? '*Link Aset:* ' + b.linkAset + '\n' : ''}
+Mohon untuk segera diproses. Terima kasih! 🙏`;
+}
+
+function renderSuccessSummary(b) {
+  document.getElementById('success-summary').innerHTML = `
+    <div class="summary-title">Ringkasan Pengajuan — ${b.id}</div>
+    <div class="summary-row"><span class="key">Nama</span><span class="val">${b.nama}</span></div>
+    <div class="summary-row"><span class="key">Divisi</span><span class="val">${b.divisi}</span></div>
+    <div class="summary-row"><span class="key">Judul Konten</span><span class="val">${b.judul}</span></div>
+    <div class="summary-row"><span class="key">Jenis Media</span><span class="val">${b.media}</span></div>
+    <div class="summary-row"><span class="key">Deadline</span><span class="val">${formatDate(b.deadline)}</span></div>
+    ${b.postDate ? `<div class="summary-row"><span class="key">Jadwal Post</span><span class="val">${formatDate(b.postDate)}</span></div>` : ''}
+  `;
+}
+
+// ====== RESET ======
+function resetForm() {
+  document.getElementById('view-form').querySelectorAll('input[type="text"], input[type="date"], input[type="tel"], input[type="url"], textarea, select').forEach(el => {
+    el.value = '';
+  });
+  document.querySelectorAll('.radio-pill').forEach(p => p.classList.remove('selected'));
+  document.querySelectorAll('input[type="radio"]').forEach(r => r.checked = false);
+  document.getElementById('media-lainnya-field').classList.add('hidden');
+  document.getElementById('media-lainnya-field').classList.remove('visible');
+  document.getElementById('cetak-field').classList.add('hidden');
+  document.getElementById('cetak-field').classList.remove('visible');
+  uploadedFiles = [];
+  renderFilePreviews();
+  currentStep = 1;
+  document.querySelectorAll('.form-page').forEach(p => p.classList.remove('active'));
+  document.getElementById('form-page-1').classList.add('active');
+  document.querySelectorAll('.step-item').forEach((t, i) => {
+    t.classList.remove('active', 'done');
+    if (i === 0) t.classList.add('active');
+  });
+  window.scrollTo({ top: 0, behavior: 'smooth' });
+}
+
+// ====== TABLES ======
+function renderTables() {
+  renderHomeTable();
+  renderDashTable();
+}
+
+function renderHomeTable() {
+  const tbody = document.getElementById('home-table-body');
+  const recent = briefs.slice().reverse().slice(0, 5);
+  if (!recent.length) {
+    tbody.innerHTML = `<tr><td colspan="8"><div class="table-empty">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" style="width:48px;height:48px;color:var(--text-light);margin-bottom:1rem"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+      <h3>Belum ada pengajuan brief</h3><p>Klik "Ajukan Brief Baru" untuk memulai</p></div></td></tr>`;
+    return;
+  }
+  tbody.innerHTML = recent.map((b, i) => `
+    <tr>
+      <td>${briefs.indexOf(b) + 1}</td>
+      <td>${formatDate(b.tanggal)}</td>
+      <td>
+        <div class="td-title">${b.nama}</div>
+        <div class="td-sub">${b.wa}</div>
+      </td>
+      <td>${b.divisi}</td>
+      <td>
+        <div class="td-title">${b.judul}</div>
+        ${b.subjudul ? `<div class="td-sub">${b.subjudul}</div>` : ''}
+      </td>
+      <td><span class="media-badge">${b.media}</span></td>
+      <td>${formatDate(b.deadline)}</td>
+      <td><span class="badge ${b.status.toLowerCase()}">${b.status}</span></td>
+    </tr>
+  `).join('');
+}
+
+function renderDashTable(filtered) {
+  const tbody = document.getElementById('dash-table-body');
+  const data = filtered || briefs.slice().reverse();
+  if (!data.length) {
+    tbody.innerHTML = `<tr><td colspan="10"><div class="table-empty">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" style="width:48px;height:48px;color:var(--text-light);margin-bottom:1rem"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+      <h3>Tidak ada data yang ditemukan</h3><p>Coba ubah filter pencarian</p></div></td></tr>`;
+    return;
+  }
+  tbody.innerHTML = data.map((b) => `
+    <tr>
+      <td>${b.no}</td>
+      <td>${formatDate(b.tanggal)}</td>
+      <td>
+        <div class="td-title">${b.nama}</div>
+        <div class="td-sub">${b.divisi}</div>
+      </td>
+      <td>${b.divisi}</td>
+      <td>
+        <div class="td-title">${b.judul}</div>
+        ${b.subjudul ? `<div class="td-sub">${b.subjudul}</div>` : ''}
+      </td>
+      <td><span class="media-badge">${b.media}</span></td>
+      <td>${formatDate(b.deadline)}</td>
+      <td>${b.postDate ? formatDate(b.postDate) : '—'}</td>
+      <td>
+        <select class="status-select badge ${b.status.toLowerCase()}" onchange="updateStatus('${b.id}', this.value, this)">
+          <option ${b.status==='Pending'?'selected':''}>Pending</option>
+          <option ${b.status==='Diproses'?'selected':''}>Diproses</option>
+          <option ${b.status==='Revisi'?'selected':''}>Revisi</option>
+          <option ${b.status==='Selesai'?'selected':''}>Selesai</option>
+        </select>
+      </td>
+      <td>
+        <div class="td-actions">
+          <button class="action-btn" onclick="showDetail('${b.id}')" title="Lihat Detail">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+          </button>
+          <button class="action-btn" onclick="sendWA('${b.id}')" title="WhatsApp">
+            <svg viewBox="0 0 24 24" fill="currentColor" style="color:#25D366"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.123.554 4.118 1.528 5.851L.057 23.882l6.195-1.622A11.946 11.946 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818a9.818 9.818 0 01-5.015-1.374l-.36-.213-3.727.977.998-3.647-.234-.374A9.818 9.818 0 1112 21.818z"/></svg>
+          </button>
+          <button class="action-btn" onclick="deleteBrief('${b.id}')" title="Hapus" style="color:var(--danger)">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="3 6 5 6 21 6"/><path d="M19 6v14a2 2 0 01-2 2H7a2 2 0 01-2-2V6m3 0V4a1 1 0 011-1h4a1 1 0 011 1v2"/></svg>
+          </button>
+        </div>
+      </td>
+    </tr>
+  `).join('');
+}
+
+// ====== FILTER ======
+function filterTable() {
+  const q = document.getElementById('search-input').value.toLowerCase();
+  const div = document.getElementById('filter-divisi').value;
+  const sts = document.getElementById('filter-status').value;
+  const med = document.getElementById('filter-media').value;
+
+  const filtered = briefs.slice().reverse().filter(b => {
+    const matchQ = !q || b.nama.toLowerCase().includes(q) || b.judul.toLowerCase().includes(q) || b.divisi.toLowerCase().includes(q) || b.id.toLowerCase().includes(q);
+    const matchDiv = !div || b.divisi === div;
+    const matchSts = !sts || b.status === sts;
+    const matchMed = !med || b.media === med;
+    return matchQ && matchDiv && matchSts && matchMed;
+  });
+
+  renderDashTable(filtered);
+}
+
+// ====== STATUS UPDATE ======
+function updateStatus(id, newStatus, selectEl) {
+  const idx = briefs.findIndex(b => b.id === id);
+  if (idx === -1) return;
+  briefs[idx].status = newStatus;
+  localStorage.setItem('briefs_sa2026', JSON.stringify(briefs));
+  selectEl.className = `status-select badge ${newStatus.toLowerCase()}`;
+  updateStats();
+  showToast(`Status diperbarui: ${newStatus}`);
+}
+
+// ====== DETAIL MODAL ======
+function showDetail(id) {
+  const b = briefs.find(b => b.id === id);
+  if (!b) return;
+  currentDetail = b;
+
+  document.getElementById('modal-body-content').innerHTML = `
+    <div class="modal-section-title">Informasi Pengaju</div>
+    <div class="modal-detail-row"><div class="modal-detail-key">No. Brief</div><div class="modal-detail-val text-gold">${b.id}</div></div>
+    <div class="modal-detail-row"><div class="modal-detail-key">Tanggal</div><div class="modal-detail-val">${formatDate(b.tanggal)}</div></div>
+    <div class="modal-detail-row"><div class="modal-detail-key">Nama Pengaju</div><div class="modal-detail-val">${b.nama}</div></div>
+    <div class="modal-detail-row"><div class="modal-detail-key">WhatsApp</div><div class="modal-detail-val">${b.wa}</div></div>
+    <div class="modal-detail-row"><div class="modal-detail-key">Divisi</div><div class="modal-detail-val">${b.divisi}</div></div>
+
+    <div class="modal-section-title">Detail Konten</div>
+    <div class="modal-detail-row"><div class="modal-detail-key">Jenis Media</div><div class="modal-detail-val">${b.media}</div></div>
+    <div class="modal-detail-row"><div class="modal-detail-key">Cetak</div><div class="modal-detail-val">${b.cetak}${b.ukuranCetak ? ' — ' + b.ukuranCetak : ''}</div></div>
+    <div class="modal-detail-row"><div class="modal-detail-key">Judul</div><div class="modal-detail-val">${b.judul}</div></div>
+    ${b.subjudul ? `<div class="modal-detail-row"><div class="modal-detail-key">Subjudul</div><div class="modal-detail-val">${b.subjudul}</div></div>` : ''}
+    <div class="modal-detail-row"><div class="modal-detail-key">Isi Konten</div><div class="modal-detail-val">${b.isi}</div></div>
+    ${b.keterangan ? `<div class="modal-detail-row"><div class="modal-detail-key">Keterangan</div><div class="modal-detail-val">${b.keterangan}</div></div>` : ''}
+
+    <div class="modal-section-title">Aset</div>
+    ${b.filesCount > 0 ? `<div class="modal-detail-row"><div class="modal-detail-key">File Upload</div><div class="modal-detail-val">${b.filesCount} file: ${b.fileNames}</div></div>` : ''}
+    ${b.linkAset ? `<div class="modal-detail-row"><div class="modal-detail-key">Link Aset</div><div class="modal-detail-val"><a href="${b.linkAset}" target="_blank" style="color:var(--info)">${b.linkAset}</a></div></div>` : ''}
+
+    <div class="modal-section-title">Jadwal</div>
+    ${b.waktuAcara ? `<div class="modal-detail-row"><div class="modal-detail-key">Waktu Acara</div><div class="modal-detail-val">${b.waktuAcara}</div></div>` : ''}
+    ${b.tempatAcara ? `<div class="modal-detail-row"><div class="modal-detail-key">Tempat Acara</div><div class="modal-detail-val">${b.tempatAcara}</div></div>` : ''}
+    <div class="modal-detail-row"><div class="modal-detail-key">Deadline</div><div class="modal-detail-val">${formatDate(b.deadline)}</div></div>
+    ${b.postDate ? `<div class="modal-detail-row"><div class="modal-detail-key">Post Date</div><div class="modal-detail-val">${formatDate(b.postDate)}</div></div>` : ''}
+
+    <div class="modal-section-title">Status & Integrasi</div>
+    <div class="modal-detail-row"><div class="modal-detail-key">Status</div><div class="modal-detail-val"><span class="badge ${b.status.toLowerCase()}">${b.status}</span></div></div>
+    <div class="modal-detail-row"><div class="modal-detail-key">Google Sheet</div><div class="modal-detail-val"><a href="${SPREADSHEET_URL}" target="_blank" style="color:var(--info);font-size:13px">Buka Spreadsheet ↗</a></div></div>
+    <div class="modal-detail-row"><div class="modal-detail-key">Google Drive</div><div class="modal-detail-val"><a href="${DRIVE_FOLDER_URL}" target="_blank" style="color:var(--info);font-size:13px">Buka Drive Folder ↗</a></div></div>
+  `;
+
+  const waMsg = buildWAMessage(b);
+  document.getElementById('modal-wa-btn').href = `https://wa.me/${WA_ADMIN}?text=${encodeURIComponent(waMsg)}`;
+  document.getElementById('detail-modal').classList.add('open');
+}
+
+function closeModal() {
+  document.getElementById('detail-modal').classList.remove('open');
+}
+
+// ====== SEND WA ======
+function sendWA(id) {
+  const b = briefs.find(b => b.id === id);
+  if (!b) return;
+  const waMsg = buildWAMessage(b);
+  window.open(`https://wa.me/${WA_ADMIN}?text=${encodeURIComponent(waMsg)}`, '_blank');
+}
+
+// ====== DELETE ======
+function deleteBrief(id) {
+  if (!confirm('Hapus pengajuan brief ini?')) return;
+  briefs = briefs.filter(b => b.id !== id);
+  briefs.forEach((b, i) => b.no = i + 1);
+  localStorage.setItem('briefs_sa2026', JSON.stringify(briefs));
+  filterTable();
+  updateStats();
+  showToast('Brief dihapus');
+}
+
+// ====== STATS ======
+function updateStats() {
+  const total = briefs.length;
+  const pending = briefs.filter(b => b.status === 'Pending').length;
+  const diproses = briefs.filter(b => b.status === 'Diproses').length;
+  const revisi = briefs.filter(b => b.status === 'Revisi').length;
+  const selesai = briefs.filter(b => b.status === 'Selesai').length;
+
+  ['stat-total','dash-total'].forEach(id => { const el = document.getElementById(id); if(el) el.textContent = total; });
+  ['stat-pending','dash-pending'].forEach(id => { const el = document.getElementById(id); if(el) el.textContent = pending; });
+  ['stat-diproses','dash-diproses'].forEach(id => { const el = document.getElementById(id); if(el) el.textContent = diproses; });
+  ['stat-selesai','dash-selesai'].forEach(id => { const el = document.getElementById(id); if(el) el.textContent = selesai; });
+  const dashRevisi = document.getElementById('dash-revisi');
+  if (dashRevisi) dashRevisi.textContent = revisi;
+}
+
+// ====== EXPORT CSV ======
+function exportCSV() {
+  const headers = ['No','ID','Tanggal','Nama','WhatsApp','Divisi','Jenis Media','Cetak','Ukuran Cetak','Judul','Subjudul','Isi Konten','Link Aset','Keterangan','Waktu Acara','Tempat Acara','Deadline','Post Date','Status'];
+  const rows = briefs.map(b => [
+    b.no, b.id, b.tanggal, b.nama, b.wa, b.divisi, b.media, b.cetak, b.ukuranCetak,
+    `"${b.judul}"`, `"${b.subjudul}"`, `"${b.isi.replace(/"/g,'""')}"`, b.linkAset,
+    `"${b.keterangan}"`, b.waktuAcara, b.tempatAcara, b.deadline, b.postDate, b.status
+  ]);
+  const csv = [headers, ...rows].map(r => r.join(',')).join('\n');
+  const blob = new Blob([csv], { type: 'text/csv;charset=utf-8;' });
+  const url = URL.createObjectURL(blob);
+  const a = document.createElement('a');
+  a.href = url; a.download = 'brief-konten-sa2026.csv';
+  a.click(); URL.revokeObjectURL(url);
+  showToast('CSV berhasil diexport');
+}
+
+// ====== FORMAT DATE ======
+function formatDate(d) {
+  if (!d) return '—';
+  const [y, m, day] = d.split('-');
+  const months = ['Jan','Feb','Mar','Apr','Mei','Jun','Jul','Agu','Sep','Okt','Nov','Des'];
+  return `${parseInt(day)} ${months[parseInt(m)-1]} ${y}`;
+}
+
+// ====== TOAST ======
+let toastTimer;
+function showToast(msg, success = true) {
+  const t = document.getElementById('toast');
+  document.getElementById('toast-msg').textContent = msg;
+  t.className = 'toast show' + (success ? ' success' : '');
+  clearTimeout(toastTimer);
+  toastTimer = setTimeout(() => t.classList.remove('show'), 3000);
+}
+
+// ====== INIT ======
+// Set today's date
+document.getElementById('f-tanggal').value = new Date().toISOString().split('T')[0];
+updateStats();
+renderHomeTable();
+
+// Close modal on overlay click
+document.getElementById('detail-modal').addEventListener('click', function(e) {
+  if (e.target === this) closeModal();
+});
+</script>
+</body>
+</html>
